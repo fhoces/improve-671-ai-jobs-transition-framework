@@ -1,0 +1,9 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/authors/
+improved/inputs/eloundou/
+improved/inputs/onet/
+improved/inputs/oews/
+improved/inputs/figures/
+improved/out/occupations.tsv

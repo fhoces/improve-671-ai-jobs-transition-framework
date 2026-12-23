@@ -1,0 +1,32 @@
+version	cut	label	weight	less	reorg	auto	grow	agree_occupations	verdict
+A: net effect of Figure 6 above zero (main)	50.0	gpt4	importance*frequency	46.31	23.26	20.16	10.27	79.1	miss
+B: posted elasticity at least 1 (unit elastic)	50.0	gpt4	importance*frequency	46.31	26.84	20.39	6.46	82.7	miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	50.0	gpt4	importance*frequency	46.31	23.31	17.94	12.44	90.8	circular
+A: net effect of Figure 6 above zero (main)	37.5	gpt4	importance*frequency	41.56	26.55	20.26	11.62		miss
+B: posted elasticity at least 1 (unit elastic)	37.5	gpt4	importance*frequency	41.56	31.48	20.5	6.46		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	37.5	gpt4	importance*frequency	41.56	27.81	18.04	12.59		circular
+A: net effect of Figure 6 above zero (main)	55.0	gpt4	importance*frequency	48.64	21.3	19.91	10.14		miss
+B: posted elasticity at least 1 (unit elastic)	55.0	gpt4	importance*frequency	48.64	24.8	20.15	6.42		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	55.0	gpt4	importance*frequency	48.64	21.27	17.69	12.39		circular
+A: net effect of Figure 6 above zero (main)	50.0	gpt4	equal	45.71	23.43	19.98	10.88		miss
+B: posted elasticity at least 1 (unit elastic)	50.0	gpt4	equal	45.71	27.61	20.21	6.46		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	50.0	gpt4	equal	45.71	24.09	17.76	12.44		circular
+A: net effect of Figure 6 above zero (main)	50.0	gpt4	importance	46.42	23.4	19.98	10.21		miss
+B: posted elasticity at least 1 (unit elastic)	50.0	gpt4	importance	46.42	26.91	20.21	6.46		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	50.0	gpt4	importance	46.42	23.38	17.76	12.44		circular
+A: net effect of Figure 6 above zero (main)	50.0	gpt4	relevance	45.36	23.64	20.13	10.87		miss
+B: posted elasticity at least 1 (unit elastic)	50.0	gpt4	relevance	45.36	27.81	20.36	6.46		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	50.0	gpt4	relevance	45.36	24.29	17.91	12.44		circular
+A: net effect of Figure 6 above zero (main)	50.0	gpt4	frequency	45.59	23.39	20.16	10.87		miss
+B: posted elasticity at least 1 (unit elastic)	50.0	gpt4	frequency	45.59	27.56	20.39	6.46		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	50.0	gpt4	frequency	45.59	24.04	17.94	12.44		circular
+A: net effect of Figure 6 above zero (main)	50.0	gpt4	times	45.93	23.02	20.16	10.88		miss
+B: posted elasticity at least 1 (unit elastic)	50.0	gpt4	times	45.93	27.21	20.4	6.46		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	50.0	gpt4	times	45.93	23.71	17.95	12.41		circular
+A: net effect of Figure 6 above zero (main)	50.0	gpt4	importance*times	47.63	22.04	20.16	10.17		miss
+B: posted elasticity at least 1 (unit elastic)	50.0	gpt4	importance*times	47.63	25.51	20.4	6.46		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	50.0	gpt4	importance*times	47.63	22.07	17.95	12.35		circular
+A: net effect of Figure 6 above zero (main)	50.0	gpt4	importance*times*relevance	47.6	22.06	20.16	10.18		miss
+B: posted elasticity at least 1 (unit elastic)	50.0	gpt4	importance*times*relevance	47.6	25.55	20.4	6.46		miss
+C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)	50.0	gpt4	importance*times*relevance	47.6	22.11	17.95	12.35		circular
+D: Figure 6 alone, cut of 15 of 40 hours on its own axis	37.5	read off Figure 6		45.56	23.36	19.45	11.63		miss

@@ -1,0 +1,64 @@
+CHECKS. Report: The AI Jobs Transition Framework (OpenAI, April 2026). Shares in percent of employment.
+
+1. The authors' own groups, added up (their result, not a recomputation)
+   less   file  47.30   printed 46   gap +2.8 percent
+   reorg  file  23.18   printed 24   gap -3.4 percent
+   auto   file  17.66   printed 18   gap -1.9 percent
+   grow   file  11.86   printed 12   gap -1.2 percent
+
+2. Employment from the BLS survey, May 2024, against the authors' file
+   same number (within 1 worker) for 915 of 923 occupations; total 152,091,610 against 152,091,614
+   different: Appraisers of Personal and Business Property, Appraisers and Assessors of Real Estate, Segmental Pavers, Weatherization Installers and Technicians, First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand, Recycling Coordinators, First-Line Supervisors of Material-Moving Machine and Vehicle Operators, First-Line Supervisors of Passenger Attendants
+
+3. Exposure: labels 'gpt4', task time 'importance*frequency', the closest of 24 to Figure 4
+   labels gpt4    mean gap over 22 major groups 2.80 to 3.38 points
+   labels human   mean gap over 22 major groups 8.98 to 9.24 points
+   labels either  mean gap over 22 major groups 4.69 to 5.45 points
+   correlation with the 22 bars 0.992; largest gap 9.5 points (major group 37)
+   Figure 5, exposure by the authors' groups:
+   grow   ours  92.5   printed 92.8
+   auto   ours  89.9   printed 91.0
+   reorg  ours  70.1   printed 76.7
+   less   ours  23.2   printed 17.8
+
+4. Circles of Figure 6: width^2 = 4.3426 + 0.021275 sqrt(employment); largest residual on the 11 named circles 0.0003
+   same employment: 876; code split differently: 16; no match: 6; of 898 circles
+   628 circles belong to one occupation only; within a colour they follow the order of the codes, with 0 exceptions
+   named by the second nearest employment number instead, the order breaks 145 times in 289 steps
+   the colours of the figure are not the groups of the file: 410 of these 628 occupations have the same one
+   occupations with a net effect: 842 of 923, 94.9 percent of employment; the others use the elasticity (at least 1)
+
+5. The four shares from our sort, exposure cut 50 percent. Match: every share within 4 percent of the print
+   A: net effect of Figure 6 above zero (main)
+      less 46.31 against 46 (+0.7)   reorg 23.26 against 24 (-3.1)   auto 20.16 against 18 (+12.0)   grow 10.27 against 12 (-14.4)
+      MISS; same group as the authors' file: 79.1 percent of occupations, 83.4 percent of employment
+   B: posted elasticity at least 1 (unit elastic)
+      less 46.31 against 46 (+0.7)   reorg 26.84 against 24 (+11.8)   auto 20.39 against 18 (+13.3)   grow 6.46 against 12 (-46.1)
+      MISS; same group as the authors' file: 82.7 percent of occupations, 84.9 percent of employment
+   C: posted elasticity at least 0.85 (circular: cut taken from the authors' groups)
+      less 46.31 against 46 (+0.7)   reorg 23.31 against 24 (-2.9)   auto 17.94 against 18 (-0.4)   grow 12.44 against 12 (+3.7)
+      CIRCULAR, not a match: the cut was found by looking at the groups it is compared with; same group as the authors' file: 90.8 percent of occupations, 90.0 percent of employment
+   Largest occupations on another side of the exposure cut than in the file (they partly offset):
+      Retail Salespersons: 2.50 percent of jobs, exposure 59.9, file: less
+      Cashiers: 2.07 percent of jobs, exposure 30.8, file: reorg
+      Teaching Assistants, Special Education: 0.45 percent of jobs, exposure 36.7, file: reorg
+      Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education: 0.45 percent of jobs, exposure 46.7, file: reorg
+
+6. What moves the result
+   version A, the 8 task weights: less 45.4 to 47.6   reorg 22.0 to 23.6   auto 20.0 to 20.2   grow 10.2 to 10.9; 0 of 8 match
+   version B, the 8 task weights: less 45.4 to 47.6   reorg 25.5 to 27.8   auto 20.2 to 20.4   grow 6.5 to 6.5; 0 of 8 match
+   version C, the 8 task weights: less 45.4 to 47.6   reorg 22.1 to 24.3   auto 17.8 to 17.9   grow 12.3 to 12.4; circular, not counted
+   our exposure cut at 37.5 percent: less 41.6 against 46 (the US report prints 15 of 40 hours, but for another measure: see 8)
+   exposure cut alone: 92.1 percent of occupations fall on the same side as in the authors' file
+
+7. The cut on elasticity in the authors' file (occupations they place above the exposure cut)
+   lowest elasticity in the grow group 0.85; a cut there sorts 467 of 474 as they do; a cut at 1 sorts 390
+   human necessity then sorts 318 of 323 as they do; exceptions: Financial Quantitative Analysts, Fraud Examiners, Investigators and Analysts, Librarians and Media Collections Specialists, Interior Designers, Insurance Sales Agents
+
+8. The cut the US report draws, on its own axis (Figure 6: 15 of 40 hours of strongly AI-applicable task time)
+   less 45.56 against 46 (-1.0)   reorg 23.36 against 24 (-2.7)   auto 19.45 against 18 (+8.0)   grow 11.63 against 12 (-3.1)
+      MISS; position, net effect and employment read off the circles, human necessity from the posted file; 2 circles left out
+   Occupations that share an employment number: lowest and highest share over every way to hand out their circles
+      (section 5 averages the circles instead, which can fall just outside where a number has more circles than occupations)
+      version A: less 46.31 to 46.31   reorg 23.29 to 23.55   auto 19.97 to 20.31   grow 9.83 to 10.43
+      version D, every occupation of the file: less 45.24 to 45.95   reorg 23.70 to 24.07   auto 19.12 to 19.47   grow 11.09 to 11.45

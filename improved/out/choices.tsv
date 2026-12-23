@@ -1,0 +1,15 @@
+choice	options	chosen	why	place in the paper or file
+Task labels	GPT-4's, the human raters', either	GPT-4's	Closest to the 22 bars of Figure 4: mean gap 2.8 to 3.4 points, against 9.0 to 9.2 (human) and 4.7 to 5.5 (either)	report, page 18 and page 28
+What counts as exposed	E1 only; E1 or E2; E2 at half	E1 or E2	Printed: either with additional tools or directly	report, page 28
+Task time weights	equal, importance, relevance, frequency (two scales) and products	importance times mean frequency category	Closest to Figure 4, by a hair: the eight differ by 0.6 points. None changes the verdict of versions A and B	report, page 28 (not named)
+O*NET release	27.2 or later	27.2	The task numbers of the labels are those of this release	not stated
+Occupation with no task ratings	drop; equal weights	equal weights	Keeps software developers and other recent codes	not stated
+Mathematicians in the authors' file	drop; repair	repair to 15-2021.00	The file holds the group name in the place of the code	the author's file, its row for Mathematicians
+Employment	BLS May 2024 split equally within a code	the same	Gives the file's number for 915 of 923 occupations	not stated; found from the file
+Exposure cut	50 percent; 37.5 percent (15 of 40 hours)	50 percent	Borrowed. The US report prints no cut for this measure. The author's European report applies 50 percent to it, and says that this best preserves the US low and high exposure split once occupations are mapped to the European list. It calls 15 hours the US reference. 37.5 is drawn on the axis of Figure 6, another measure. On our measure 37.5 gives 41.6 for the share with less change; on the axis of Figure 6 it gives 45.6 (version D), and automation risk still misses	European report, page 17; report, page 21 (pages of the PDF)
+Rule for grow	A: net effect in Figure 6 above zero; B: elasticity at least 1; C: elasticity at least 0.85	A sets the level	A is the printed rule on the values drawn in the figure. C is circular: its cut was found by looking at the authors' posted groups, so its closeness is not a match	report, page 21; European report, page 10
+Net effect of exactly zero	grow; not grow	not grow	European report: a positive net effect	European report, page 10
+Occupations that share one employment number	drop; average of their circles	average	They cannot be told apart in the figure. Over every way to hand out the circles, grow goes from 9.8 to 10.4 and automation risk from 20.0 to 20.3: both miss	own
+Occupations with no circle (81)	drop; elasticity at least 1	elasticity at least 1	Unit elastic, the line of Figure 2	report, page 13
+Low necessity and net effect from -0.5 to 0	automation risk; reorganize	automation risk	The exception is stated for Europe only	European report, page 10
+Several kinds of necessity	any kind counts	any kind counts	The file gives one kind per occupation or none	file

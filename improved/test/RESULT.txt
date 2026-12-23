@@ -1,0 +1,36 @@
+passed  sort by hand
+passed  totals by hand
+passed  exposure by hand
+passed  circles by hand
+passed  exposure, second calculation
+passed  version C, second calculation
+passed  file summed by group, second calculation
+passed  employment close to the file
+passed  circles fit the named occupations
+passed  named circles keep their net effect
+passed  version C is circular even when it hits the print
+passed  cut on Figure 6 by hand
+passed  order of the circles holds for the nearest name only
+passed  bounds by hand
+passed  deliberate error 1 noticed: sort_jobs.py: .ge(cut) -> .gt(cut)
+passed  deliberate error 2 noticed: sort_jobs.py: necessity.ne("none") -> necessity.eq("none")
+passed  deliberate error 3 noticed: sort_jobs.py: .fillna(0).ge -> .fillna(100).ge
+passed  deliberate error 4 noticed: sort_jobs.py: "grow": high * grow -> "grow": grow
+passed  deliberate error 5 noticed: sort_jobs.py: w.mul(emp, axis=0).sum() / emp.sum() -> w.mean()
+passed  deliberate error 6 noticed: exposure.py: f.gpt4_exposure.ne("E0") -> f.gpt4_exposure.eq("E1")
+passed  deliberate error 7 noticed: exposure.py: np.prod( -> np.sum(
+passed  deliberate error 8 noticed: exposure.py: w.where(rated, 1.0).fillna(0.0) -> w.fillna(1.0)
+passed  deliberate error 9 noticed: exposure.py: q["Data Value"] / 100 * q["Category"] -> q["Data Value"] / 100
+passed  deliberate error 10 noticed: employment.py: / soc.map(n) -> (removed)
+passed  deliberate error 11 noticed: employment.py: / line.map(parts) -> (removed)
+passed  deliberate error 12 noticed: employment.py: MERGED.get(s, s) -> s
+passed  deliberate error 13 noticed: net_effect.py: (y > 0) -> (y >= 0)
+passed  deliberate error 14 noticed: net_effect.py: / b) ** 2 -> / b)
+passed  deliberate error 15 noticed: net_effect.py: np.square(w), 1) -> w, 1)
+passed  deliberate error 16 noticed: common.py: "reorg": "Jobs that will reorganize" -> "auto": "Jobs that will reorganize"
+passed  deliberate error 17 noticed: common.py: = "15-2021.00" -> = "15-2099.00"
+passed  deliberate error 18 noticed: run.py: if version.startswith("C"): return "circular" -> pass
+passed  deliberate error 19 noticed: figure6_cut.py: c.x >= cut -> c.x > cut
+passed  deliberate error 20 noticed: figure6_cut.py: c.net_effect > 0 -> c.net_effect >= 0
+passed  deliberate error 21 noticed: figure6_cut.py: sign * cost -> cost
+35 passed, 0 failed
