@@ -5,8 +5,8 @@
 | Study | The AI Jobs Transition Framework: Mapping AI's Near-Term Impact on Jobs |
 | Authors | Alex Martin Richmond (OpenAI), 2026 |
 | Version used | April 2026 edition, corrected on 30 April 2026, https://cdn.openai.com/pdf/the-ai-jobs-transition-framework_report.pdf |
-| Census score before | 4 of 7: code not published; the author posts the group of each occupation |
-| Census score after | 5 of 7: the chain runs and one or more shares miss; marks "our code", "inputs as printed" |
+| Census score before | 3 of 6: code not published; the author posts the group of each occupation |
+| Census score after | 4 of 6: the chain runs and one or more shares miss; marks "our code", "inputs as printed" |
 | Date | 23 December 2026 |
 | Done by | Opus 5.6, under the census project's improvement protocol |
 | Cost | 5.58 dollars at API list prices: 3.76 for the searches, the code and its checks and 1.82 for the second check and this repository |
